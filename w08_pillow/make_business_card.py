@@ -53,7 +53,7 @@ def font_settings():
             "info": font_info
         }
         
-    except OSError:
+    except OSError as e:
         logger.error(
             f"警告: フォントが見つかりません: {e}"
         )
