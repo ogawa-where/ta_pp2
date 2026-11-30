@@ -179,13 +179,13 @@ def insert_text(base_img, bg_color, w, font_dict, my_title, my_name, save_path):
 
         base_img.save(save_path)
         logger.info(
-            f"名詞が完成しました! 出力先をご確認ください!: {save_path}"
+            f"名刺が完成しました! 出力先をご確認ください!: {save_path}"
         )
         return True
 
     except Exception as e:
         logger.error(
-            f"名詞作成中にエラーが発生しました: {e}"
+            f"名刺作成中にエラーが発生しました: {e}"
         )
         raise
 
