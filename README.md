@@ -19,7 +19,7 @@
 
 <p align="center"><sub>2026/10 〜 2027/01 ・ 毎週火曜 14:30〜（JST）</sub></p>
 
-<p align="center"><code>▓▓▓▓▓▓▓▓░░░░░░░</code>　8 / 15 回</p>
+<p align="center"><code>▓▓▓▓▓▓▓▓▓░░░░░░</code>　9 / 15 回</p>
 
 <div align="center">
 
@@ -33,7 +33,7 @@
 | **06** | `11/17` | 📂 [**logging**](./w06_logging/) | |
 | **07** | `11/24` | 📂 [**web_scraping**](./w07_web_scraping/) | 🚫 TA不在 |
 | **08** | `12/01` | 📂 [**pillow**](./w08_pillow/) | |
-| **09** | `12/08` | — | |
+| **09** | `12/08` | 📂 [**file_management**](./w09_file_management/) | |
 | **10** | `12/15` | — | |
 | **11** | `12/22` | — | |
 | **12** | `01/05` | — | |
