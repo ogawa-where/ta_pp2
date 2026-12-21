@@ -19,7 +19,7 @@
 
 <p align="center"><sub>2026/10 〜 2027/01 ・ 毎週火曜 14:30〜（JST）</sub></p>
 
-<p align="center"><code>▓▓▓▓▓▓▓▓▓▓░░░░░</code>　10 / 15 回</p>
+<p align="center"><code>▓▓▓▓▓▓▓▓▓▓▓░░░░</code>　11 / 15 回</p>
 
 <div align="center">
 
@@ -35,7 +35,7 @@
 | **08** | `12/01` | 📂 [**pillow**](./w08_pillow/) | |
 | **09** | `12/08` | 📂 [**file_management**](./w09_file_management/) | |
 | **10** | `12/15` | 📂 [**openpyxl**](./w10_openpyxl/) | |
-| **11** | `12/22` | — | |
+| **11** | `12/22` | 📂 [**ezsheets**](./w11_ezsheets/) | |
 | **12** | `01/05` | — | |
 | **13** | `01/12` | — | |
 | **14** | `01/19` | — | |
